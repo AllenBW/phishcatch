@@ -116,3 +116,8 @@ dist
 .pnp.*
 
 .DS_Store
+
+# WXT build output
+.output
+output
+.wxt
